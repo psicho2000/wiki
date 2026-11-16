@@ -1,15 +1,31 @@
 Allgemein
     Beim Start ausführen: Ein
 System
+    Erweitertes Einfügen: Ein
+    Awake: Ein
+    Befehlspalette: Ein
+    Farbwähler: Ein
     Heller Modus
         Heller Modus: Ein
         Zeitplan
             Modus: Sonnenuntergang bis Sonnenaufgang
             Standort: Ort festlegen
-    PowerToys Run
+    PowerToys Run: Ein
         Anzahl der Ergebnisse, die vor dem scrollen angezeigt werden: 10
+    Bildschirmlineal: Ein
+    Tastenkombinationsübersicht: Ein
+        Windows-Taste gedrückt halten: Taskleistenindikatur anzeigen
+Fenster & Layouts
+    Always on Top: Aus
+    Fancy Zones: Ein
+    Window Hopper: Ein
 Eingabe und Ausgabe
     Mausdienstprogramme
+        Mein Maus suchen: Ein
         Aktivierungsmethode: 2x RightCtrl
-    Schnelle Akzentuierung
-        Aus
+    Schnelle Akzentuierung: Ein
+        Aktivierungsschlüssel: Pfeil nach links/rechts
+        Symbolleiste
+            Position der Symbolleiste: Zentriert
+            Unicode-Code [...] anzeigen: Ein
+            Auswahl von links starten: Ein
