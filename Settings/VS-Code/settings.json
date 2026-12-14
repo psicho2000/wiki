@@ -69,6 +69,7 @@
     "workbench.colorTheme": "Solarized Dark",
     "workbench.editor.enablePreview": false,
     "workbench.startupEditor": "newUntitledFile",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
     "zenMode.hideLineNumbers": false,
     "editor.renderLineHighlight": "gutter",
     "workbench.colorCustomizations": {
