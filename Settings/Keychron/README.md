@@ -51,7 +51,22 @@ Notes:
 
 Achtung:
 * Layouts mit Suffix `-a` sind kompatibel mit usevia.app
-* Layouts mit Suffix `-b` sind kompatibel mit launcher.keychron.com
+* Layouts mit Suffix `-b` und größer sind kompatibel mit launcher.keychron.com
+
+### Konkrete Konfigurationen
+
+keychron_k5_pro_custom.layout-c.json is kompatibel mit AutoHotKey4.ahk:
+* Nubs -> Keychron Fn
+* Fn+H/J/K/L -> Arrow Keys
+* Fn+-/[/;/' -> F17-F20
+* F17-F20 -> ßüöä (per AutoHotKey4.ahk)
+
+keychron_k5_pro_custom.layout-d.json is kompatibel mit AutoHotKey5.ahk:
+* Nubs bleibt
+* AHK
+    * Nubs -> AltGr
+    * AltGr+H/J/K/L -> Arrow Keys
+    * AltGr+-/[/;/' -> ßüöä
 
 Beachte Notizen in [QMK/VIA](#qmkvia).
 
