@@ -53,12 +53,16 @@
 	cy5cblxuSWYgeW91IGZpbmQgbm90aGluZyB3b3J0aCBmaXhpbmcsIHNheSBzbyBwbGFp
 	bmx5LiJ9XQ==
 	</data>
+	<key>CompactMinimalTabBarHeight</key>
+	<real>38</real>
 	<key>CopySelection</key>
 	<true/>
 	<key>Default Bookmark Guid</key>
 	<string>701CB3D3-C961-465F-8504-C9A8521855F2</string>
 	<key>Default Browser Profile Guid</key>
 	<string>B1DC2B98-1455-4F03-B76C-05E0A0EFFC58</string>
+	<key>DefaultTabBarHeight</key>
+	<real>24</real>
 	<key>EnableAPIServer</key>
 	<true/>
 	<key>EnableProxyIcon</key>
@@ -184,6 +188,8 @@
 	<false/>
 	<key>HideScrollbar</key>
 	<false/>
+	<key>HideTab</key>
+	<true/>
 	<key>HotkeyMigratedFromSingleToMulti</key>
 	<true/>
 	<key>IRMemory</key>
@@ -879,6 +885,8 @@
 			<string></string>
 			<key>Show Mark Indicators</key>
 			<false/>
+			<key>Show Rich Tab Content</key>
+			<true/>
 			<key>Silence Bell</key>
 			<true/>
 			<key>Sync Title</key>
@@ -1778,6 +1786,8 @@
 			<string>kNextWindowPointerAction</string>
 		</dict>
 	</dict>
+	<key>PreserveWindowSizeWhenTabBarVisibilityChanges</key>
+	<true/>
 	<key>Print In Black And White</key>
 	<true/>
 	<key>QuitWhenAllWindowsClosed</key>
@@ -1786,20 +1796,34 @@
 	<false/>
 	<key>ShowFullScreenTabBar</key>
 	<false/>
+	<key>ShowMenuBarItem</key>
+	<false/>
+	<key>ShowPaneTitlesEvenIfOnlyOnePane</key>
+	<false/>
 	<key>SoundForEsc</key>
 	<false/>
 	<key>SplitPaneDimmingAmount</key>
 	<real>0.14826133950242718</real>
+	<key>StatusBarHeight</key>
+	<real>21</real>
 	<key>StatusBarPosition</key>
 	<integer>1</integer>
+	<key>StretchTabsToFillBar</key>
+	<true/>
 	<key>TabStyleWithAutomaticOption</key>
 	<integer>4</integer>
+	<key>TabViewType</key>
+	<integer>0</integer>
 	<key>TerminalMargin</key>
 	<integer>5</integer>
+	<key>TerminalVMargin</key>
+	<integer>2</integer>
 	<key>ToolbeltTools</key>
 	<array>
 		<string>Profiles</string>
 	</array>
+	<key>UseBorder</key>
+	<true/>
 	<key>VisualIndicatorForEsc</key>
 	<false/>
 	<key>WebKitAdblockEnabled</key>
