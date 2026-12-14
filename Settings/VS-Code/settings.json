@@ -96,5 +96,7 @@
         "✅": true,
         "💥": true,
         "❌": true
-    }
+    },
+    "code-eol.highlightExtraWhitespace": true,
+    "code-eol.highlightNonDefault": true
 }

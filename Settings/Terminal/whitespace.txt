@@ -1,6 +1,14 @@
 # Vim
 # * Use ga to get the ASCII code of a character
-# * Use :set list! (<leader>q) to toggle showing whitespace as defined in set listchars
+# * Use :set list! (`<leader>q` in Vim, `<leader>uq` in my LazyVim) to toggle showing whitespace as defined in set listchars
+# * Use :set ff? to check the file's line endings
+# * Reopen the fdiles as Unix so the \r stays visible: :e ++ff=unix
+# Shell
+# * Use `cat --show-all whitespace.txt` to show whitespace characters in the file
+#   show-all: show non printing, show ends, show tabs
+# * Use `file --exclude json file.json` to skip the JSON test, because the line-determinator check belongs to the plain-text test
+# Visual Studio Code: shows the dominant line ending (whichever exists more often in the current file) if using mixed line endings.
+
 
 # Visual Studio Code
 # ```json
@@ -17,8 +25,9 @@
 
 Carriage Return Line Feed
 Line Feed
-	tabulator
-    spaces
+		tabulator
+        spaces
+trailing space   
 non-breaking space
 breaking space
 semicolon ;
