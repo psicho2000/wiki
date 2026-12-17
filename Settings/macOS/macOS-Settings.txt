@@ -217,6 +217,8 @@ iTerm2
                     ~/Projects/wiki/Settings/iTerm2
                 Save changes: Automatically
         Appearance
+            Tabs
+                Fenstergröße beibehalten, wenn die Tabliste ein- oder ausgeblendet wird
             Dimming
                 Dimming amount: 15
         Profiles
@@ -233,6 +235,8 @@ iTerm2
                 Columns: 115
                 Rows: 65
                 Screen: Screen with Cursor
+                ✅ Erweiterten Tab-Inhalt anzeigen
+                    Untertitel entfernen
             Terminal
                 Notifications
                     x Silence bell
