@@ -4,10 +4,7 @@
 
 "US International - Custom.bundle" [mit Ukelele erzeugt] installieren
     1. Install bundle
-       a) Ukelele > File > Install > Show Organiser
-           Set Folder...: Pfad zu o.g. Datei
-           Schieben zu "Installed for Current User"
-       b) Alternativ: Kopieren nach "~/Library/Keyboard Layouts/"
+       * Kopieren nach "~/Library/Keyboard Layouts/"
     2. Logout and Login again
     3. Note: Karabiner might be obstructing the key "non_us_backlash" (`~). If so, temporarily edit Karabiner settings:
        Virtual Keyboard > Keyboard type: ANSI
@@ -244,8 +241,13 @@ iTerm2
                     o Show mark indicators
             Keys
                 General
-                    Left Option key: Esc+
-                    Right Option key: Normal
+                    ❌ Anwendungs-Tastenfeldmodus zulassen
+                    ❌ Tasten mit CSI u melden
+                    ❌ Apps können ändern, wie Tasten gemeldet werden
+                    ❌ Bild auf, Bild ab, Pos1 und Ende scrollen außerhalb interaktiver Apps
+                    ✅ 󰘵 bei Spezialtasten wie Pfeiltasten als Alt behandeln
+                    Left Option key: Esc+       ❌ Apps können dies ändern
+                    Right Option key: Normal    ❌ Apps können dies ändern
                 Key Mappings (Preset... > Import ... > Custom-Key-Mappings.itermkeymap)
                     + 󰘴 F6:             Send Escape Sequence "[17;5~"   (tmux: Rename session)
                     + 󰘴 F11:            Send Escape Sequence "[23;5~"   (tmux: Join window)
@@ -318,13 +320,10 @@ Ukelele
         * Num8                              -> €
 
 * Always install for Current User (Installing for All Users crashes)
+    * `~/Library/Keyboard\ Layouts/`: Location for Current User
+    * `/Library/Keyboard\ Layouts/`: Location for All Users
 * Update procedure:
-    1. Ukelele > File > Install > Show Organiser
-        a. Set Folder... > Documents
-        b. Remove from current user
-    2. Copy 'US International - Custom.bundle' to Documents
-    3. Ukelele > File > Install > Show Organiser
-        a. Install for Current User
+    1. `cp -R "${PROJECT_DIR}/wiki/Settings/macOS/US International - Custom.bundle" ~/Library/Keyboard\ Layouts/`
     4. Relogin
     5. Systemeinstellungen > Keyboard > Texteingabe > Eingabequellen > Bearbeiten...
         + > Englisch > US International - Custom > Hinzufügen
