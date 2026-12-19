@@ -2,9 +2,9 @@
 ; Place Shortcut to this file in Autostart (Win+R: "shell:startup")
 
 ; Apps (on Keyboard, map spare keys to F13-F15)
-F13::Run("`"C:\Users\m.meier\AppData\Local\Programs\Obsidian\Obsidian.exe`"")
-F14::Run("`"C:\Program Files\KeePassXC\KeePassXC.exe`"")
-F15::Run("`"C:\Users\m.meier\AppData\Local\slack\slack.exe`"")
+F13::Run('"\path\to\obsidian"')
+F14::Run('"\path\to\keepass"')
+F15::Run('"\path\to\chat-app"')
 ; Could use F16 for Calc, if Keyboard does not offer a mapping
 
 ; Remap left \| (<>|) to AltGR
