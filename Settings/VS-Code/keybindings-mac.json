@@ -70,5 +70,9 @@
     {
         "key": "ctrl+shift+down",
         "command": "workbench.action.navigateForwardInEditLocations"
+    },
+    {
+    "key": "cmd+k cmd+p",
+    "command": "workbench.action.showAllEditors"
     }
 ]
