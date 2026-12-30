@@ -34,8 +34,10 @@ Windows Settings (Win+I)
         Bildanzeige: ImageGlass
         Videoplayer: VLC
         Webbrowser: Chrome
-    Geräte
+    Bluetooth & Geräte
         Maus > Maus- und Cursorgröße anpassen
+        Tastatur
+            Copilot-Taste auf Tastatur anpassen: Claude
         Touchpad
             x Touchpad ein
             x Touchpad eingeschaltet lassen, wenn eine Maus angeschlossen ist
